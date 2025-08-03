@@ -1,0 +1,7 @@
+# Rules file for PRAB engine
+triage:
+  red_flags: true
+  enforce_format: true
+  summary_style: registrar
+  allow_mdt_suggestions: true
+  restrict_plan_speculation: true
